@@ -1,4 +1,10 @@
 # ✦ Creare
+## Live Demo
+
+[Launch Creare AI](https://creare-ai.onrender.com/)
+
+Creare is hosted on Render and accessible
+from any device with an internet connection.
 
 **Imagine. Ask. Create.**
 
